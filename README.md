@@ -169,7 +169,6 @@ Things you can print, mill, bolt on or build. Most of the models are written in 
 | [Yamaha_TW200_Parts](https://github.com/zelon88/Yamaha_TW200_Parts) | Aftermarket part designs for the Yamaha TW200 motorcycle, starting with a headlight guard & a taillight guard. |
 | [Compressor_Piston_Jacket](https://github.com/zelon88/Compressor_Piston_Jacket) | A 3D printable retrofit kit that puts the piston & connecting rod from a budget 12V inflator into an EverStart MAXX jump starter's air compressor. |
 | [Taig_Milling_Machine_Handles](https://github.com/zelon88/Taig_Milling_Machine_Handles) | Axis control handles for manually operating Taig milling machines, with source, renderings & printing notes. |
-| [Motorized_Bike_Data](https://github.com/zelon88/Motorized_Bike_Data) | A community collection of verifiable data about motorized bicycle configurations. Submissions welcome. |
 | [Robots](https://github.com/zelon88/Robots) | The body designs for my robot fleet live here too, alongside the code. |
 
 ---
