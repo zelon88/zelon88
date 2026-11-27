@@ -4,14 +4,14 @@
 
 ## :cat: Hi there! You've found @Zelon88's Github Page!
 
-## About Me
-By day I enjoy being outdoors, going on adventures, & riding off road vehicles. By night I develop open-source software for pleasure and for business. 
-
-My projects emphasize security, privacy, & self-hosted alternatives to popular Cloud services. I am driven by a desire to not rely on proprietary software or third party services to accomplish my goals.
-
 I'm **Justin Grimes**, owner and lead developer of **HonestRepair Software**, based in Massachusetts, USA. This is the official home of HonestRepair's source code, and every product has its own repository linked below. Welcome, and thank you for stopping by!
 
 Everything here is free to use, read & change. If something I built saved you a weekend, caught a nasty file, or made your self-hosted life a little nicer, I would love to hear about it. A star, a bug report, a translation, a sponsorship or a job offer all keep this going, and there's more on that [at the bottom](#support-the-work).
+
+## About Me
+By day I enjoy spending time with my kids, going on adventures, & riding off road vehicles. By night I develop open-source software for pleasure and for business. 
+
+My projects emphasize security, privacy, & self-hosted alternatives to popular Cloud services. I am driven by a desire to not rely on proprietary software or third party services to accomplish my goals.
 
 > **No cookies · No databases · No third party connections · No analytics · No exceptions.**
 > That is the rule every HonestRepair application is built by.
