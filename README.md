@@ -62,6 +62,12 @@ The successor to HRCloud2, built on the HRProprietary Engine. It is early days, 
 Detects by file hash, file name, content signature, host name or URL, looks inside nested archives, and reports a confirmed match differently from a guess. Its definitions are plain text you can actually read. A standalone microservice that the rest of the family uses as a dependency.<br>
 <sub><b>Status:</b> Active &nbsp;·&nbsp; <a href="https://github.com/zelon88/ScanCore">Source</a> &nbsp;·&nbsp; <a href="https://github.com/zelon88/ScanCore_Definitions">Definitions</a></sub></td>
 </tr>
+<tr>
+<td valign="middle" align="center"><a href="https://github.com/zelon88/Purple_Team"><img src="assets/logos/Purple_Team_banner.png" alt="Purple_Team" height="72"></a></td>
+<td valign="middle"><b>We attack our own software, in public, and write down how we stopped ourselves.</b><br>
+The quality system behind every product in the family. The red pass finds how something fails, the blue pass names the control that catches it, and a finding only closes once that control runs without anyone having to remember it. No product code lives here, only the procedures, controls and records that keep it honest.<br>
+<sub><b>Status:</b> Active &nbsp;·&nbsp; <a href="https://github.com/zelon88/Purple_Team">Source</a> &nbsp;·&nbsp; <a href="https://github.com/zelon88/Purple_Team/blob/main/QUALITY_MANUAL.md">Quality Manual</a></sub></td>
+</tr>
 </table>
 
 <details>
