@@ -13,8 +13,7 @@ By day I enjoy spending time with my kids, going on adventures, & riding off roa
 
 My projects emphasize security, privacy, & self-hosted alternatives to popular Cloud services. I am driven by a desire to not rely on proprietary software or third party services to accomplish my goals.
 
-> **No cookies · No databases · No third party connections · No analytics · No exceptions.**
-> That is the rule every HonestRepair application is built by.
+> **HRConvert2 uses no cookies, no database, no CDN, no analytics & no telemetry. Its optional accounts sign in without cookies.**
 
 <p align="center">
   <a href="#honestrepair-software"><b>Flagship Software</b></a> &nbsp;·&nbsp;
@@ -34,14 +33,14 @@ Our flagship products...
 <table>
 <tr>
 <td valign="middle" align="center" width="300"><a href="https://github.com/zelon88/HRConvert2"><img src="assets/logos/HRConvert2_banner.png" alt="HRConvert2" height="72"></a></td>
-<td valign="middle"><b>Convert almost anything, on your own server. Nothing ever leaves it.</b><br>
-A self-hosted file converter built for the public internet, with every converter locked in a sandbox. Hundreds of formats, 26 languages, and it runs on a Raspberry Pi.<br>
+<td valign="middle"><b>Convert almost anything, on your own server.</b><br>
+A self-hosted file converter with 530+ formats & 26 languages, free software under the GPLv3.<br>
 <sub><b>Status:</b> Active &nbsp;·&nbsp; <a href="https://github.com/zelon88/HRConvert2">Source</a> &nbsp;·&nbsp; <a href="https://hub.docker.com/r/zelon88/hrconvert2">Docker image</a></sub></td>
 </tr>
 <tr>
 <td valign="middle" align="center"><a href="https://github.com/zelon88/HRProprietary"><img src="assets/logos/HRProprietary_banner.png" alt="HRProprietary" height="72"></a></td>
 <td valign="middle"><b>You write the part that makes your application yours. The Engine does the rest.</b><br>
-The engine under the rest of the family: a security-first foundation for self-hosted PHP applications on Linux, on the web and the command line. Anything that reads your users' files runs in a sandbox.<br>
+The engine under the rest of the family: a foundation for self-hosted PHP applications on Linux, on the web and the command line.<br>
 <sub><b>Status:</b> Active &nbsp;·&nbsp; <a href="https://github.com/zelon88/HRProprietary">Source</a></sub></td>
 </tr>
 <tr>
@@ -219,7 +218,7 @@ Not in a position to give money? Here are free ways to help that matter just as 
 
 **What I can do for you:**
 
-- 🧱 **Self-hosted applications** in PHP on Linux, designed to be security-first from the first line, like HRConvert2, HRProtect & HRCloud3
+- 🧱 **Self-hosted applications** in PHP on Linux, like HRConvert2, HRProtect & HRCloud3
 - 🔒 **Hardening & sandboxing** for software that has to handle files from people you do not trust
 - 🦠 **Antivirus, intrusion detection & blue team tooling**, plus the Windows sysadmin automation that goes with it
 - 🔄 **File conversion & document pipelines** that keep your data on your own hardware
